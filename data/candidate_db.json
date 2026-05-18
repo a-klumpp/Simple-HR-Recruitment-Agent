@@ -1,0 +1,17 @@
+{
+  "ravi.patel@example.com": {
+    "status": "contacted"
+  },
+  "andreas.mueller@example.com": {
+    "status": "contacted"
+  },
+  "lukas.becker@example.com": {
+    "status": "contacted"
+  },
+  "wei.zhang@example.com": {
+    "status": "contacted"
+  },
+  "sophie.laurent@example.com": {
+    "status": "contacted"
+  }
+}
